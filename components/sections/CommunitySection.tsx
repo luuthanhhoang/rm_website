@@ -41,7 +41,7 @@ const CommunitySection = () => {
                 </h3>
 
                 <p className="text-[var(--rm-gray-600)] mb-8 leading-relaxed">
-                  Become part of the world's greatest football family. Connect
+                  Become part of the world greatest football family. Connect
                   with millions of fans, get exclusive content, and never miss a
                   moment of Real Madrid magic.
                 </p>

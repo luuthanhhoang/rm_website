@@ -161,7 +161,7 @@ const SpecialFeaturesSection = () => {
             </h3>
             <p className="text-white/80 mb-6 max-w-2xl mx-auto">
               From historic victories to legendary performances, explore the
-              moments that have defined Real Madrid's extraordinary legacy.
+              moments that have defined Real Madrid extraordinary legacy.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <button className="bg-white text-[var(--rm-navy)] px-6 py-3 rounded-lg font-bold hover:bg-gray-100 transition-colors duration-200">
